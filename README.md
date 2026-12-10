@@ -1,4 +1,4 @@
-# LCHS — Website Redesign Concept, Version 2
+# LCHS — Website Redesign Concept, Version 3
 
 An **independent, unofficial** responsive prototype for Licking County Humane Society (LCHS). Not commissioned, approved, or endorsed by LCHS. All donations, adoption information, signups and inquiries link to the official website.
 
@@ -37,3 +37,6 @@ Research references: https://lchspets.org/ , https://lchspets.org/adoption-infor
 - All donation actions link to the organization’s public donation page.
 - Venmo, Cash App and Zelle are deliberately presented as **unconnected ideas**, not payment links. Add verified charity-owned accounts or QR codes only after explicit LCHS approval.
 - Claims that a specific donation amount buys a particular service are intentionally avoided.
+
+## Version 3
+Integrated prototype navigation and shared styling. Use sample data only; no live integrations.
